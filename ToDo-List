@@ -1,0 +1,28 @@
+Here’s a concise and well-structured **PhD research proposal summary** tailored for strong academic applications — focused on your experience, motivation, and the “AI for Air Quality in Lahore” topic:
+
+---
+
+### 🧾 **Proposed PhD Research Summary**
+
+**Title:**
+*AI-Driven Air Quality Forecasting and Decision Support for Smog-Affected Urban Environments: A Case Study of Lahore, Pakistan*
+
+**Background & Motivation:**
+Air pollution has become a critical environmental and public health issue in South Asia, particularly in Lahore, Pakistan — one of the most polluted cities in the world. Having lived in Lahore for 27 years, I have witnessed firsthand the severe impacts of smog, respiratory illness, and limited urban visibility. While recent government initiatives, such as the introduction of anti-smog vehicles, show progress, data-driven approaches to understand and predict pollution events remain limited. This research aims to develop intelligent, data-driven solutions for air quality forecasting and management using artificial intelligence.
+
+**Research Objectives:**
+
+1. To design and implement machine learning models for real-time air quality prediction using environmental, meteorological, and satellite data.
+2. To identify the key contributors to smog formation through data analysis of urban emissions, weather patterns, and traffic data.
+3. To develop a web-based decision-support system for policymakers to visualize, forecast, and mitigate pollution events in urban areas.
+
+**Methodology:**
+The research will employ a data-driven methodology combining open environmental datasets (e.g., NASA MODIS, Sentinel-5P, OpenAQ) with local meteorological and traffic data. Predictive modeling will use deep learning approaches such as LSTM and convolutional neural networks to capture spatial and temporal patterns in air pollution. The system will be validated through case studies in Lahore and extended to other South Asian cities for model generalization. A user-focused web dashboard will integrate the models into a practical decision-support tool.
+
+**Expected Outcomes:**
+This research will provide a scalable AI framework for urban air quality forecasting, contributing both to environmental data science and policy-making. It aims to support government and environmental agencies in designing effective anti-smog measures, improving public health, and advancing the sustainable development goals related to clean air and climate action.
+
+**Keywords:**
+Air Quality, Smog, Machine Learning, Environmental Data Science, Urban Sustainability, Lahore, Predictive Analytics
+
+---
